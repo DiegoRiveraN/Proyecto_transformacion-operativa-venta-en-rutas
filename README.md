@@ -1,5 +1,5 @@
 # Transformación operativa de venta en rutas
-
+[Ver presentación del proyecto (PDF)](./transformacion-venta-en-rutas.pdf)
 **Proyecto profesional · Diciembre de 2025 a septiembre de 2026**  
 **Mi participación ·** Administré el proyecto, fui Product Owner al inicio y desempeñé funciones de Scrum Master.  
 **Hito principal ·** Puesta en marcha de la operación migrada el **11 de mayo de 2026**.  
